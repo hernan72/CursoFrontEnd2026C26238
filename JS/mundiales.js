@@ -7,7 +7,8 @@ document.addEventListener("DOMContentLoaded", () => {
     // usos aync/wait
     async function cargarMundiales() {
         try {
-            const respuesta = await fetch("./mundiales.json");
+            const API_URL ="./mundiales.json";
+            const respuesta = await fetch(API_URL);
 
             if (!respuesta.ok) {
                 throw new Error(`Error HTTP: ${respuesta.status}`);

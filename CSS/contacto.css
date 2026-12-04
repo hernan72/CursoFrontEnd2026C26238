@@ -63,11 +63,11 @@ ul a:hover{
 #contenedor-contacto {
     display: grid;
     grid-template-columns: 2fr 1fr; 
-    gap: 30px;
+    gap: 20px;
     align-items: center;
     
     width: 90%;
-    margin: 40px auto;
+    margin: 20px auto;
     flex: 1;
 }
 
@@ -79,8 +79,9 @@ ul a:hover{
 
 #section1 {
     grid-column: 1/2;
-    min-height: auto;
     place-content: center;
+    height: auto;
+    min-height: 50vw;
 }
 
 fieldset{
@@ -95,6 +96,22 @@ fieldset{
     width: 100%;
     box-sizing: border-box;
 }
+
+.mensaje-error {
+    color: #d93025;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: -4px;
+    margin-bottom: 4px;
+    display: block;
+}
+
+#contenedor-contacto input.input-error,
+#contenedor-contacto textarea.input-error {
+    border: 2px solid #d93025;
+    background-color: #fff6f6;
+}
+
 
 #section2 {
     
