@@ -1,0 +1,148 @@
+[
+  {
+    "titulo": "Mundial 1930",
+    "banner": "./media/mundial_1930.png",
+    "banderas": [{ "src": "./media/uy.webp", "alt": "Bandera Uruguay" }],
+    "campeon": { "src": "./media/sel_1930.jpg", "alt": "Equipo Uruguay" }
+  },
+  {
+    "titulo": "Mundial 1934",
+    "banner": "./media/mundial_1934.png",
+    "banderas": [{ "src": "./media/it.webp", "alt": "Bandera Italia" }],
+    "campeon": { "src": "./media/sel_1934.webp", "alt": "Equipo Italia" }
+  },
+  {
+    "titulo": "Mundial 1938",
+    "banner": "./media/mundial1_1938.png",
+    "banderas": [{ "src": "./media/fr.webp", "alt": "Bandera Francia" }],
+    "campeon": { "src": "./media/sel_1938.webp", "alt": "Equipo Italia" }
+  },
+  {
+    "titulo": "Mundial 1950",
+    "banner": "./media/mundial_1950.png",
+    "banderas": [{ "src": "./media/br.webp", "alt": "Bandera Brasil" }],
+    "campeon": { "src": "./media/sel_1950.webp", "alt": "Equipo Uruguay" }
+  },
+  {
+    "titulo": "Mundial 1954",
+    "banner": "./media/mundial_1954.png",
+    "banderas": [{ "src": "./media/ch.webp", "alt": "Bandera Suiza" }],
+    "campeon": { "src": "./media/sel_1954.webp", "alt": "Equipo Alemania" }
+  },
+  {
+    "titulo": "Mundial 1958",
+    "banner": "./media/mundial_1958.png",
+    "banderas": [{ "src": "./media/se.webp", "alt": "Bandera Suecia" }],
+    "campeon": { "src": "./media/sel_1958.webp", "alt": "Equipo Brasil" }
+  },
+  {
+    "titulo": "Mundial 1962",
+    "banner": "./media/mundial_1962.png",
+    "banderas": [{ "src": "./media/cl.webp", "alt": "Bandera Chile" }],
+    "campeon": { "src": "./media/sel_1962.webp", "alt": "Equipo Brasil" }
+  },
+  {
+    "titulo": "Mundial 1966",
+    "banner": "./media/mundial_1966.png",
+    "banderas": [{ "src": "./media/gb-eng.webp", "alt": "Bandera Inglaterra" }],
+    "campeon": { "src": "./media/sel_1966.webp", "alt": "Equipo Inglaterra" }
+  },
+  {
+    "titulo": "Mundial 1970",
+    "banner": "./media/mundial_1970.png",
+    "banderas": [{ "src": "./media/mx.webp", "alt": "Bandera Mexico" }],
+    "campeon": { "src": "./media/sel_1970.webp", "alt": "Equipo Brasil" }
+  },
+  {
+    "titulo": "Mundial 1974",
+    "banner": "./media/mundial_1974.png",
+    "banderas": [{ "src": "./media/de.webp", "alt": "Bandera Alemania" }],
+    "campeon": { "src": "./media/sel_1974.webp", "alt": "Equipo Alemania" }
+  },
+  {
+    "titulo": "Mundial 1978",
+    "banner": "./media/mundial_1978.png",
+    "banderas": [{ "src": "./media/ar.webp", "alt": "Bandera Argentina" }],
+    "campeon": { "src": "./media/sel_1978.webp", "alt": "Equipo Argentina" }
+  },
+  {
+    "titulo": "Mundial 1982",
+    "banner": "./media/mundial_1982.png",
+    "banderas": [{ "src": "./media/es.webp", "alt": "Bandera España" }],
+    "campeon": { "src": "./media/sel_1982.webp", "alt": "Equipo Italia" }
+  },
+  {
+    "titulo": "Mundial 1986",
+    "banner": "./media/mundial_1986.png",
+    "banderas": [{ "src": "./media/mx.webp", "alt": "Bandera Mexico" }],
+    "campeon": { "src": "./media/sel_1986.webp", "alt": "Equipo Argentina" }
+  },
+  {
+    "titulo": "Mundial 1990",
+    "banner": "./media/mundial_1990.png",
+    "banderas": [{ "src": "./media/it.webp", "alt": "Bandera Italia" }],
+    "campeon": { "src": "./media/sel_1990.webp", "alt": "Equipo Alemania" }
+  },
+  {
+    "titulo": "Mundial 1994",
+    "banner": "./media/mundial_1994.png",
+    "banderas": [{ "src": "./media/us.webp", "alt": "Bandera EEUU" }],
+    "campeon": { "src": "./media/sel_1994.png", "alt": "Equipo Brasil" }
+  },
+  {
+    "titulo": "Mundial 1998",
+    "banner": "./media/mundial_1998.png",
+    "banderas": [{ "src": "./media/fr.webp", "alt": "Bandera Francia" }],
+    "campeon": { "src": "./media/sel_1998.webp", "alt": "Equipo Francia" }
+  },
+  {
+    "titulo": "Mundial 2002",
+    "banner": "./media/mundial_2002.png",
+    "banderas": [
+      { "src": "./media/kr.webp", "alt": "Bandera Korea" },
+      { "src": "./media/jp.webp", "alt": "Bandera Japon" }
+    ],
+    "campeon": { "src": "./media/sel_2002.webp", "alt": "Equipo Brasil" }
+  },
+  {
+    "titulo": "Mundial 2006",
+    "banner": "./media/mundial_2006.png",
+    "banderas": [{ "src": "./media/de.webp", "alt": "Bandera Alemania" }],
+    "campeon": { "src": "./media/sel_2006.webp", "alt": "Equipo Italia" }
+  },
+  {
+    "titulo": "Mundial 2010",
+    "banner": "./media/mundial_2010.png",
+    "banderas": [{ "src": "./media/za.webp", "alt": "Bandera Sudafrica" }],
+    "campeon": { "src": "./media/sel_2010.webp", "alt": "Equipo España" }
+  },
+  {
+    "titulo": "Mundial 2014",
+    "banner": "./media/mundial_2014.png",
+    "banderas": [{ "src": "./media/br.webp", "alt": "Bandera Brasil" }],
+    "campeon": { "src": "./media/sel_2014.webp", "alt": "Equipo Alemania" }
+  },
+  {
+    "titulo": "Mundial 2018",
+    "banner": "./media/mundial_2018.png",
+    "banderas": [{ "src": "./media/ru.webp", "alt": "Bandera Rusia" }],
+    "campeon": { "src": "./media/sel_2018.webp", "alt": "Equipo Francia" }
+  },
+  {
+    "titulo": "Mundial 2022",
+    "banner": "./media/mundial_2022.png",
+    "banderas": [{ "src": "./media/qa.webp", "alt": "Bandera Qatar" }],
+    "campeon": { "src": "./media/sel_2022.webp", "alt": "Equipo Argentina" }
+  },
+  {
+    "titulo": "Mundial 2026",
+    "banner": "./media/mundial_2026.png",
+    "banderas": [
+      { "src": "./media/ca.webp", "alt": "Bandera Canada" },
+      { "src": "./media/mx.webp", "alt": "Bandera Mexico" },
+      { "src": "./media/us.webp", "alt": "Bandera EEUU" }
+    ],
+    "campeon": { "src": "./media/sel_2026.webp", "alt": "Equipo España" }
+  }
+]
+

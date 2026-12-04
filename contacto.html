@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./CSS/index.css">
+    <link rel="stylesheet" href="./CSS/contacto.css">
     <link href="https://fonts.googleapis.com/css2?family=Playwrite+BE+WAL+Guides&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
    
@@ -17,40 +17,47 @@
             <ul>
                 <li class="opciones" id="opcion1"> <a href="./index.html">Inicio</a> </li>
                 <li class="opciones" id="opcion5"> <a href="./mundiales.html">Mundiales</a> </li>
-                <li class="opciones" id="opcion3"> <a href="mm mmm">Datos</a> </li>
-                <li class="opciones" id="opcion4"> <a href="mm mmm">Formaciones</a> </li>
+                <li class="opciones" id="opcion3"> <a href="#">Datos</a> </li>
+                <li class="opciones" id="opcion4"> <a href="#">Formaciones</a> </li>
                
             </ul>
         </nav>
     </header>
 
-    <main>
-    <br>    
-    <span> Para contactarnos, dejanos tus datos</span><br><br>
-
+<main>
+    <br>
+    <h2> Para contactarnos, dejanos tus datos:</h2><br>
+    <div id="contenedor-contacto">
+    
+    <section id="section1">
     <form action="https://formspree.io/f/mvkzorqd" method="POST">
     <fieldset>
         <legend>Información personal</legend>
-        <br>
         <label for="nombre">Nombre: </label>
-        <input type="text" id="nombre" name="nombre" size="40" required>
+        <input type="text" id="nombre" name="nombre" size="40">
     
         <label for="fnac">Fecha de nacimiento:</label>
-        <input type="date" id="fnac" name="fnac" ><br><br>
+        <input type="date" id="fnac" name="fnac" >
         <label for="email">Email:</label>
-        <input type="email" id="email" name="email" size="40" required><br><br>
-    </fieldset><br>
+        <input type="email" id="email" name="email" size="40">
+    </fieldset>
     <fieldset>
-        <legend>Detalle el mensaje</legend><br>
+        <legend>Detalle el mensaje</legend>
         <label for="asunto">Asunto:</label>  
-        <input type="text" id="asunto" name="asunto"  required><br>  <br>
+        <input type="text" id="asunto" name="asunto">
         
-        <label for="mensaje">Mensaje:</label><br>
-        <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribí acá tu mensaje..."></textarea><br>
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribí acá tu mensaje..."></textarea>
         <button type="submit">Enviar</button>
     </fieldset>
     </form>
-    </main>
+    </section>
+    <section id="section2">
+    <img width=80% src="../media/pelota.png" alt="Balon de futbol">
+
+    </section>
+    </div>
+</main>
 
     <footer>
     <div class="seccion1">
@@ -67,7 +74,8 @@
             <p class="copyright">&copy; 2026 - Resumen de los Mundiales.</p>
             <p>Todos los derechos reservados.</p>
         </div>
-
+    </div>
     </footer>
+    <script src="./JS/contacto.js"></script>    
 </body>
 </html>
