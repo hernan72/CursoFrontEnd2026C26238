@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="./CSS/index.css">
     <link href="https://fonts.googleapis.com/css2?family=Playwrite+BE+WAL+Guides&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-   <title>Pre-Entrega- Front End - Comision 26238 - Mundiales</title>
+    <title>Pre-Entrega- Front End - Comision 26238 - Mundiales</title>
 </head>
 <body>
     <header>
@@ -22,14 +22,12 @@
         </nav>
     </header>
     <main>
-       
         <div class="contenedor-etiquetas">
-            
-           
-            
+<!-- aqui se cargaran las etiquetas de cada mundial */-->
         </div>        
     </main>
-   <footer>
+
+    <footer>
     <div class="seccion1">
         <div class="div-ft-redes">
             <p>Redes sociales </p>
@@ -46,6 +44,15 @@
         </div>
     </div>
     </footer>
+    
+    <!--Modal-->
+    <div id="modalOverlay" class="modal-overlay oculto">
+        <div class="modal-contenido">
+            <button id="btnCerrarModal" class="btn-cerrar" type="button">✕</button>
+            <img id="imgModal" src="" alt="Detalle del mundial" class="modal-img">
+        </div>
+    </div>
+    <!--Fin Modal-->
     <script src="./JS/mundiales.js"></script>
 </body>
 </html>

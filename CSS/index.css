@@ -194,7 +194,62 @@ footer{
    
     
 }
+/*modal*/
+/* Fondo oscuro superpuesto a toda la página */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
 
+  /* Estado visible con transición suave */
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Estado oculto (mantiene el flex para poder animar el zoom) */
+.modal-overlay.oculto {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* Contenedor que hace el efecto de zoom */
+.modal-contenido {
+  position: relative;
+  transform: scale(1);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Arranca achicado al 60% y se expande al abrirse */
+.modal-overlay.oculto .modal-contenido {
+  transform: scale(0.6);
+}
+
+/* Foto del campeón ocupando el 80% de la pantalla sin deformarse */
+.modal-img {
+  width: 80vw;
+  height: 80vh;
+  object-fit: contain;
+  display: block;
+}
+
+/* Botón X arriba a la derecha */
+.btn-cerrar {
+  position: absolute;
+  top: -35px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+}
+/*modal*/
 footer > div{
    
     width:100%;
@@ -231,7 +286,7 @@ footer > div{
 }
 .div-ft-redes p{
     align-self: center;
-  
+}  
 /*contacto*/
 
 .contenedor-contacto{
@@ -244,7 +299,7 @@ footer > div{
     }
 
 
-}
+
 fieldset{
     max-width: 80vw;
     padding: 5px 10px;
